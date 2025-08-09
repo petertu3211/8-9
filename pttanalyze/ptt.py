@@ -2,7 +2,9 @@ import requests
 from bs4 import BeautifulSoup
 import jieba
 from collections import Counter
-
+# 安裝所需套件: requests, beautifulsoup4, jieba
+# 使用 pip 安裝:
+# pip install requests beautifulsoup4 jieba
 def get_hot_articles():
     url = 'https://www.ptt.cc/bbs/hotboards.html'
     res = requests.get(url)
