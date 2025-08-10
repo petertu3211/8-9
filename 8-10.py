@@ -1,1 +1,2 @@
-print("hello word")
+x="abc"
+print(type(x))
