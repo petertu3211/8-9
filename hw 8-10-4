@@ -1,0 +1,6 @@
+cake=int(input("請輸入蛋糕數量:"))
+person=int(input("請輸入人數:"))
+a=cake // person
+b=cake % person
+print("每人分到的蛋糕數量:", a)
+print("剩餘的蛋糕數量:", b)

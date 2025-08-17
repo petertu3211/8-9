@@ -1,0 +1,5 @@
+book=float(input("書本數量:"))
+pen=float(input("筆數量:"))
+note=float(input("筆記本數量:"))
+cost=(book*120 + pen*15 + note*45)*0.9
+print("總花費:", cost,"元")
